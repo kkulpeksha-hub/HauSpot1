@@ -49,7 +49,7 @@ export function ReportDangerForm({
         danger_type:   selectedType,
         lat:           position.lat,
         lng:           position.lng,
-        description:   description.trim() || undefined,
+        description: (description ?? '').trim(),
         alert_radius_m: 500,
       })
       onSuccess?.(report)
