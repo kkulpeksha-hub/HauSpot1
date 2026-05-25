@@ -47,8 +47,8 @@ export function ReportDangerForm({
     try {
       const report = await dangerApi.report({
         danger_type:   selectedType,
-        lat:           position.lat,
-        lng:           position.lng,
+        latitude:  position.lat,
+        longitude: position.lng,
         description: (description ?? '').trim(),
         alert_radius_m: 500,
       })
