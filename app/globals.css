@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --hau-orange: #F97316;
+  --hau-dark: #0F172A;
+  --hau-card: #111827;
+  --hau-border: #1E293B;
+  --hau-text: #F1F5F9;
+  --hau-muted: #94A3B8;
+  --hau-red: #EF4444;
+  --hau-green: #10B981;
+}
+
+html, body {
+  background: var(--hau-dark);
+  color: var(--hau-text);
+  font-family: 'Nunito', sans-serif;
+  height: 100%;
+  overflow: hidden;
+}
+
+#__next, body > div { height: 100%; }
+
+/* Leaflet dark theme fix */
+.leaflet-container { background: #162032 !important; }
+.leaflet-tile-pane { filter: brightness(0.9); }
+.leaflet-control-attribution { background: rgba(15,23,42,0.8) !important; color: #64748B !important; }
+.leaflet-control-zoom a { background: #111827 !important; color: #94A3B8 !important; border-color: #1E293B !important; }
+.leaflet-popup-content-wrapper { background: #0F172A !important; border: 1px solid #1E293B; border-radius: 12px !important; color: #F1F5F9 !important; }
+.leaflet-popup-tip { background: #0F172A !important; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0F172A; }
+::-webkit-scrollbar-thumb { background: #334155; border-radius: 2px; }
+
+/* Animations */
+@keyframes bounce { 0%,100% { transform: translateY(-4px); } 50% { transform: translateY(0); } }
+@keyframes ping { 0% { transform: scale(1); opacity: 0.8; } 100% { transform: scale(2.5); opacity: 0; } }
+@keyframes slideDown { from { transform: translateY(-100%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+
+.animate-bounce    { animation: bounce 1s ease-in-out infinite; }
+.animate-ping      { animation: ping 1.5s ease-out infinite; }
+.animate-slide-down { animation: slideDown 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-fade-in   { animation: fadeIn 0.3s ease both; }
+.animate-pulse     { animation: pulse 1.5s ease-in-out infinite; }
+
+/* Chat bubbles */
+.bubble-own   { background: linear-gradient(135deg, #F97316, #EA580C); border-radius: 18px 18px 4px 18px; }
+.bubble-other { background: #1E293B; border-radius: 18px 18px 18px 4px; }
